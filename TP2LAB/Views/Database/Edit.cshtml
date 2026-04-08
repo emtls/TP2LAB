@@ -1,0 +1,17 @@
+@model TP2LAB.Models.DatabaseModel
+
+@{
+    ViewBag.Title = "Редактирование базы данных";
+}
+
+<h2>Редактирование</h2>
+
+@using (Html.BeginForm())
+{
+    @Html.LabelForModel("Редактирование записи")
+    @Html.EditorForModel()
+    <br />
+    <input type="submit" value="Сохранить" />
+    <br />
+    @Html.ActionLink("Назад к списку", "Index")
+}

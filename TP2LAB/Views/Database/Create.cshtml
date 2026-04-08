@@ -1,0 +1,17 @@
+@model TP2LAB.Models.DatabaseModel
+
+@{
+    ViewBag.Title = "Создание базы данных";
+}
+
+<h2>Создание новой записи</h2>
+
+@using (Html.BeginForm())
+{
+    @Html.LabelForModel("Новая база данных")
+    @Html.EditorForModel()
+    <br />
+    <input type="submit" value="Создать" />
+    <br />
+    @Html.ActionLink("Назад к списку", "Index")
+}
